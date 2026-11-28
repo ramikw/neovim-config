@@ -28,6 +28,9 @@ return {
 		config = function()
 			---@type rustaceanvim.Opts
 			vim.g.rustaceanvim = {
+				tools = {
+					float_win_config = { border = "rounded" },
+				},
 				dap = {
 					configuration = {
 						type = "rust-gdb",

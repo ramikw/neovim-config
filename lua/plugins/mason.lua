@@ -5,6 +5,7 @@ return {
 			registries = {
 				"github:mason-org/mason-registry",
 			},
+			ui = { border = "rounded" },
 		},
 	},
 	{
@@ -54,6 +55,7 @@ return {
 				signs = false,
 				update_in_insert = false,
 				severity_sort = true,
+				float = { border = "rounded" },
 			})
 		end,
 	},

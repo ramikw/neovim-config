@@ -230,7 +230,8 @@ return {
 		{
 			"<leader>dh",
 			function()
-				require("dap.ui.widgets").hover()
+				local view = require("dap.ui.widgets").hover()
+				vim.api.nvim_win_set_config(view.win, { border = "rounded" })
 			end,
 			desc = "Debug Hover",
 		},

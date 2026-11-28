@@ -142,7 +142,6 @@ vim.cmd([[
 
 -- Styling
 
-vim.o.winborder = "rounded"
 vim.opt.wrap = true
 vim.opt.linebreak = true
 vim.opt.breakindent = true

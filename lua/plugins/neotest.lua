@@ -56,6 +56,7 @@ return {
 					enabled = true,
 					force_default = true,
 				},
+				floating = { border = "rounded" },
 			})
 		end,
 		keys = {

@@ -28,6 +28,8 @@ return {
 				},
 			},
 			auto_toggle = true,
+			help = { border = "rounded" },
+			hover = { border = "rounded" },
 		},
 	},
 }

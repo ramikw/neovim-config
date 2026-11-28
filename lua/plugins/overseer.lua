@@ -3,6 +3,8 @@ return {
 	---@type overseer.SetupOpts
 	opts = {
 		dap = false,
+		form = { border = "rounded" },
+		task_win = { border = "rounded" },
 		task_list = {
 			keymaps = {
 				-- Defaults shadow the global <C-j>/<C-k> window navigation, trapping you in the task list
