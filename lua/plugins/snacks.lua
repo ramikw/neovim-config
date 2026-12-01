@@ -134,7 +134,6 @@ return {
 		terminal = {
 			win = {
 				height = 0.25,
-				wo = { winhighlight = "Normal:TerminalNormal,NormalNC:TerminalNormal,NormalFloat:TerminalNormal,FloatBorder:TerminalBorder,FloatTitle:TerminalBorder,SignColumn:TerminalNormal" },
 				keys = {
 					nav_h = { "<C-h>", term_nav("h"), desc = "Go to Left Window", expr = true, mode = "t" },
 					nav_j = { "<C-j>", term_nav("j"), desc = "Go to Lower Window", expr = true, mode = "t" },
