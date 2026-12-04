@@ -13,6 +13,21 @@ return {
 			},
 		},
 	},
+	config = function(_, opts)
+		require("overseer").setup(opts)
+		-- The g? help popup has no border option; apply winborder just while it opens
+		local keymap_util = require("overseer.keymap_util")
+		local show_help = keymap_util.show_help
+		keymap_util.show_help = function(...)
+			local prev = vim.o.winborder
+			vim.o.winborder = "rounded"
+			local ok, err = pcall(show_help, ...)
+			vim.o.winborder = prev
+			if not ok then
+				error(err)
+			end
+		end
+	end,
 	keys = {
 		{
 			"<leader>ot",
