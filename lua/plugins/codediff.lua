@@ -20,7 +20,6 @@ return {
 	opts = {
 		diff = {
 			layout = "side-by-side",
-			cycle_hunks_across_files = true,
 			ignore_trim_whitespace = true,
 			compute_moves = true,
 		},
