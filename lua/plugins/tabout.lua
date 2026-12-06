@@ -10,5 +10,14 @@ return {
 		act_as_shift_tab = true,
 		completion = false,
 		ignore_beginning = true,
+		tabouts = {
+			{ open = "'", close = "'" },
+			{ open = '"', close = '"' },
+			{ open = "`", close = "`" },
+			{ open = "(", close = ")" },
+			{ open = "[", close = "]" },
+			{ open = "{", close = "}" },
+			{ open = "<", close = ">" },
+		},
 	},
 }
