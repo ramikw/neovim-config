@@ -16,6 +16,12 @@ map({ "n", "x" }, "<Up>", "v:count == 0 ? 'gk' : 'k'", { desc = "Up", expr = tru
 
 map({ "n", "x" }, "<C-s>", "<cmd>w<cr><esc>", { desc = "Save File" })
 
+-- Quit (LazyVim-style <leader>q group)
+
+map("n", "<leader>qq", "<cmd>confirm qa<cr>", { desc = "Quit All" })
+map("n", "<leader>qw", "<cmd>wqa<cr>", { desc = "Save All and Quit" })
+map("n", "<leader>qx", "<cmd>qa!<cr>", { desc = "Quit All Without Saving" })
+
 -- Move between windows
 
 map("n", "<C-h>", "<C-w>h", { desc = "Go to Left Window", remap = true })
