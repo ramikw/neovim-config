@@ -28,6 +28,14 @@ return {
 		config = function()
 			---@type rustaceanvim.Opts
 			vim.g.rustaceanvim = {
+				server = {
+					default_settings = {
+						["rust-analyzer"] = {
+							-- Concealed link URLs still count towards wrapping and break lines in hovers
+							hover = { links = { enable = false } },
+						},
+					},
+				},
 				tools = {
 					float_win_config = { border = "rounded" },
 				},
