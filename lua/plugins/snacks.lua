@@ -54,7 +54,8 @@ return {
 	},
 	---@type snacks.Config
 	opts = {
-		bigfile = { enabled = true },
+		-- default is 1.5MB; this is 512 kB
+		bigfile = { enabled = true, size = 512 * 1024 },
 		quickfile = { enabled = true },
 		statuscolumn = { enabled = true },
 		input = { enabled = true },
