@@ -61,6 +61,7 @@ return {
 				"pymanifest",
 				"python",
 				"regex",
+				"ron",
 				"rust",
 				"scss",
 				"sql",
