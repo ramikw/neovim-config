@@ -33,6 +33,7 @@ return {
 				"gitcommit",
 				"gitignore",
 				"go",
+				"hcl",
 				"html",
 				"http",
 				"java",
@@ -66,6 +67,7 @@ return {
 				"scss",
 				"sql",
 				"svelte",
+				"terraform",
 				"toml",
 				"tsv",
 				"tsx",
@@ -96,6 +98,9 @@ return {
 					require("nvim-treesitter").install(parsersToInstall)
 				end
 			end)
+
+			-- OpenTofu uses the terraform grammar
+			vim.treesitter.language.register("terraform", { "opentofu", "opentofu-vars" })
 
 			vim.api.nvim_create_autocmd("FileType", {
 				callback = function(args)

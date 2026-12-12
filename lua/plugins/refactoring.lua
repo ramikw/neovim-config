@@ -32,15 +32,45 @@ return {
 	},
 	cmd = "Refactor",
 	keys = {
-		{ "<leader>rs", function() require("refactoring").select_refactor() end, mode = { "n", "x" }, desc = "Select Refactor" },
+		{
+			"<leader>rs",
+			function()
+				require("refactoring").select_refactor()
+			end,
+			mode = { "n", "x" },
+			desc = "Select Refactor",
+		},
 		{ "<leader>rf", refactor("extract_func"), mode = { "n", "x" }, expr = true, desc = "Extract Function" },
-		{ "<leader>rF", refactor("extract_func_to_file"), mode = { "n", "x" }, expr = true, desc = "Extract Function To File" },
+		{
+			"<leader>rF",
+			refactor("extract_func_to_file"),
+			mode = { "n", "x" },
+			expr = true,
+			desc = "Extract Function To File",
+		},
 		{ "<leader>rx", refactor("extract_var"), mode = { "n", "x" }, expr = true, desc = "Extract Variable" },
 		{ "<leader>ri", refactor("inline_var"), mode = { "n", "x" }, expr = true, desc = "Inline Variable" },
-		{ "<leader>rp", debug("print_var", { output_location = "below" }, "iw"), expr = true, desc = "Debug Print Variable" },
-		{ "<leader>rp", debug("print_var", { output_location = "below" }), mode = "x", expr = true, desc = "Debug Print Variable" },
+		{
+			"<leader>rp",
+			debug("print_var", { output_location = "below" }, "iw"),
+			expr = true,
+			desc = "Debug Print Variable",
+		},
+		{
+			"<leader>rp",
+			debug("print_var", { output_location = "below" }),
+			mode = "x",
+			expr = true,
+			desc = "Debug Print Variable",
+		},
 		{ "<leader>rP", debug("print_loc", { output_location = "below" }), expr = true, desc = "Debug Print Location" },
 		-- `ag` = whole buffer (mini.ai textobject defined in mini.lua)
-		{ "<leader>rc", debug("cleanup", { restore_view = true }, "ag"), expr = true, remap = true, desc = "Debug Cleanup" },
+		{
+			"<leader>rc",
+			debug("cleanup", { restore_view = true }, "ag"),
+			expr = true,
+			remap = true,
+			desc = "Debug Cleanup",
+		},
 	},
 }

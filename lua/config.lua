@@ -27,6 +27,17 @@ vim.opt.smoothscroll = true
 
 vim.opt.splitkeep = "screen"
 
+-- OpenTofu files (Neovim only knows .tf/.tfvars, as terraform)
+
+vim.filetype.add({
+	extension = {
+		tofu = "opentofu",
+	},
+	pattern = {
+		[".*%.tofu%.json"] = "json",
+	},
+})
+
 -- Mode is already shown by lualine
 
 vim.opt.showmode = false

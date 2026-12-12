@@ -36,6 +36,7 @@ return {
 				"powershell_es", -- PowerShell
 				"protols", -- Protocol buffer
 				"texlab", -- Latex
+				"tofu_ls", -- OpenTofu / Terraform
 				"vtsls", -- Typescript
 			}
 
