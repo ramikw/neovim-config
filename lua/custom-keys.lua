@@ -1,9 +1,14 @@
 local map = vim.keymap.set
 local defaultMapOptions = { silent = true, noremap = true }
 
--- Clear highlighting on escape in normal mode
+-- Clear search highlighting and multicursors on escape in normal mode
+-- (the built-in key for clearing multicursors, <C-l>, is mapped to window navigation below)
 
-map("n", "<esc>", "<cmd>:noh<CR>", defaultMapOptions)
+local multicursor_ns = vim.api.nvim_create_namespace("nvim.multicursor")
+map("n", "<esc>", function()
+	vim.cmd.nohlsearch()
+	vim.api.nvim_buf_clear_namespace(0, multicursor_ns, 0, -1)
+end, { silent = true, desc = "Clear search highlight and multicursors" })
 
 -- Move by screen line on wrapped text, unless a count is given
 
