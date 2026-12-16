@@ -228,6 +228,13 @@ return {
 			desc = "Open Marks",
 		},
 		{
+			"<leader>fk",
+			function()
+				require("snacks").picker.keymaps()
+			end,
+			desc = "Search Keymaps",
+		},
+		{
 			"go",
 			function()
 				require("snacks").gitbrowse.open()
